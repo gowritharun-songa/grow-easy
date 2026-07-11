@@ -1,0 +1,11 @@
+{
+  "name": "grow-easy",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=web"
+  }
+}
